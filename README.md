@@ -67,15 +67,12 @@ Then ask your agent things like:
 
 👉 **[Get Pro on Gumroad](https://amygraphics.gumroad.com/l/mcp-pro)** — instant license delivery.
 
-### ⚡ Solana USDC (instant, borderless)
 
-Send $7.99 (single) or $14.99 (suite) USDC to:
 
 ```
 8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ
 ```
 
-Then verify: `POST https://inboxforge-api.agentweb-hub.workers.dev/verify-solana` with `{"signature":"<tx_signature>"}`.
 
 ---
 
